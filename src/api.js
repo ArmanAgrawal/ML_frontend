@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://ml-frontend.vercel.app",
+  baseURL: "https://diabetesprediction-t82b.onrender.com",
 });
 
 export default API;
