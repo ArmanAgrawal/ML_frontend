@@ -670,7 +670,7 @@ function App() {
 
         {/* Footer */}
         <div className="footer">
-          <p>© 2024 Diabetes Risk Predictor | For informational purposes only. Consult a healthcare provider for medical advice.</p>
+          <p>Diabetes Risk Predictor | For informational purposes only. Consult a healthcare provider for medical advice.</p>
         </div>
       </div>
     </div>
