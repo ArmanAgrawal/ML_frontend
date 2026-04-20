@@ -649,9 +649,7 @@ function App() {
                   <button onClick={resetApp} className="btn-secondary">
                     New Assessment
                   </button>
-                  <button className="btn-outline">
-                    Download Report
-                  </button>
+                  
                 </div>
               </div>
             </div>
